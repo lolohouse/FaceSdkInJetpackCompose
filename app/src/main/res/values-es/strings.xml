@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">TestFaceId</string>
+    <string name="home_screen_info">Test para probar el SDK de FaceScan</string>
+    <string name="home_screen_scan_face">Escanear Cara</string>
+    <string name="face_scan_screen_similary">Las imagenes son similares al %1$.2f %%</string>
+    <string name="face_scan_screen_loading_sdk">Inicializando SDK de FaceScan…</string>
+    <string name="face_scan_screen_get_galery_image">Obtener imagen de la galeria</string>
+    <string name="face_scan_screen_scan">Escanear</string>
+    <string name="face_scan_screen_error_initialize_sdk">Error al inicializar el SDK.</string>
+    <string name="face_scan_screen_retry">Reintentar</string>
+    <string name="face_scan_screen_compare_images">Comparar Imagenes</string>
+    <string name="face_scan_screen_loading_compare">Comparando imagenes...</string>
+    <string name="face_scan_screen_error_compare">Error al camprar las imagenes.</string>
+    <string name="face_scan_screen_camera_permission">La aplicacion necesita permisos para acceder a la camara.</string>
+    <string name="face_scan_screen_button_permission_camera">Acceso a la camara.</string>
+    <string name="face_scan_screen_error_not_images">No hay imagenes a comparar.</string>
+
+</resources>

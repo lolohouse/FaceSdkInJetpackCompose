@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">TestFaceId</string>
+    <string name="home_screen_info">Text to handle integration Face Scan</string>
+    <string name="home_screen_scan_face">Scan Face</string>
+    <string name="face_scan_screen_similary">The images are similar in %1$.2f %%</string>
+    <string name="face_scan_screen_loading_sdk">Initialize FaceSCan SDK…</string>
+    <string name="face_scan_screen_get_galery_image">Get Image form galery</string>
+    <string name="face_scan_screen_scan">Scan</string>
+    <string name="face_scan_screen_error_initialize_sdk">Error to initialize SDK.</string>
+    <string name="face_scan_screen_retry">Try again</string>
+    <string name="face_scan_screen_compare_images">Compare Images</string>
+    <string name="face_scan_screen_loading_compare">Loadin...</string>
+    <string name="face_scan_screen_error_compare">Err to compare images.</string>
+    <string name="face_scan_screen_camera_permission">The camera is important for this app. Please grant the permission.</string>
+    <string name="face_scan_screen_button_permission_camera">Acces to camera</string>
+    <string name="face_scan_screen_error_not_images">Not Images to compare.</string>
+    <!-- Strings used for fragments for navigation -->
+
+</resources>

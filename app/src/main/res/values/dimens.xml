@@ -1,0 +1,6 @@
+<resources>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_big">32dp</dimen>
+    <dimen name="width_image">100dp</dimen>
+</resources>
